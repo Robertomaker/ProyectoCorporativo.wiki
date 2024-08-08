@@ -40,4 +40,4 @@ Se mostrara un mensaje de exito y las opciones de "eliminar otro cliente" o "ir 
 
  Seccion de referencia para usuario administrador:
 
-El administrador sera todo aquel que cuente con la infoarmacion de sesion.
+El administrador sera todo aquel que cuente con la informacion de sesion.
