@@ -41,6 +41,13 @@ Se añade el fichero.
 Se realiza el commit.
 Se hace el push.
 En el repositorio en github aparecera un "Compare & pull request"
+Presionamos "Compare & pull request"
+Y por ultimo presionamos "Create pull request".
+
+Hacer merge:
+
+Nos paramos en la rama que recibira los cambios.
+Ponemos "git merge" y se coloca primero la rama que esta actualizada y despues la rama que recibira los cambios.
+Agregamos los cambio con git add . y agregamos un commit.
 
 
-![20211202_131131](https://github.com/user-attachments/assets/07424cc0-6502-43d3-8968-4ac0c1a97cf5)
