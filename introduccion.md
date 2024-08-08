@@ -1,0 +1,2 @@
+Proyecto corporativo con el fin de apoyar a una organizacion a mejorar algun area del negocio. El proyecto consiste principalmente en la generacion de algun tipo de software o aplicacion que permita mejorar las operaciones de la empresa, haciendolas mas sencillas y rapidas, optimizando tiempo que se 
+puede usar para mejorar en otras areas que presenten areas de oportunidad.
